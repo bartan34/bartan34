@@ -6,8 +6,6 @@ Software developer in Dublin 🇮🇪. By day I build web and mobile apps with A
 - ☸️ Contributing to [Headlamp](https://github.com/kubernetes-sigs/headlamp/pulls?q=is%3Apr+author%3Abartan34) and [Argo CD](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3Abartan34)
 - 🌱 Interested in green cloud: [carbon vs cost across AWS regions](https://github.com/bartan34/aws-region-carbon-benchmark)
 
-<br clear="right">
-
 ### Stack
 
 <p>
@@ -15,7 +13,14 @@ Software developer in Dublin 🇮🇪. By day I build web and mobile apps with A
   <img src="https://skillicons.dev/icons?i=kubernetes,terraform,aws,githubactions,cloudflare,linux&theme=dark" alt="Kubernetes, Terraform, AWS, GitHub Actions, Cloudflare, Linux">
 </p>
 
-### Featured: Yardmaster
+### Featured
+
+<a href="https://github.com/bartan34/yardmaster"><img align="left" width="64" alt="Yardmaster logo" src="assets/yardmaster.png"></a>
+
+**[Yardmaster](https://github.com/bartan34/yardmaster)**<br>
+Mission control for the AI coding agents on your machine.
+
+<br clear="left">
 
 <a href="https://getyardmaster.app"><img width="49%" alt="Yardmaster Now: live agent sessions with their project, processes and ports" src="assets/now-dark.webp"></a> <a href="https://getyardmaster.app"><img width="49%" alt="Yardmaster Reclaim: disk used by agent and dev data, and safe cleanup" src="assets/reclaim-dark.webp"></a>
 
