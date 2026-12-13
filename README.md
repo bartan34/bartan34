@@ -9,9 +9,10 @@ Software developer in Dublin 🇮🇪. By day I build web and mobile apps with A
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,angular,nestjs,mysql,react,tailwind,rust,tauri&theme=dark" alt="TypeScript, Angular, NestJS, MySQL, React, Tailwind"><br>
-  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,aws,githubactions,cloudflare,linux&theme=dark" alt="Go, Docker, Kubernetes, Terraform, AWS, GitHub Actions, Linux">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,angular,nestjs,react,next,mysql&theme=dark" alt="TypeScript, NodeJS, Angular, NestJS, React, NextJS, MySQL"><br>
+  <img src="https://skillicons.dev/icons?i=go,docker,kubernetes,terraform,aws,githubactions,linux&theme=dark" alt="Go, Docker, Kubernetes, Terraform, AWS, GitHub Actions, Linux">
 </p>
+
 
 ### Featured
 
